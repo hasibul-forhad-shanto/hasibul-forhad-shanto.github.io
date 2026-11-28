@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shantokhan500.github.io/hasibul-forhad-shanto/sitemap.xml
