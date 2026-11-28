@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://shantokhan500.github.io/hasibul-forhad-shanto/</loc>
+    <loc>https://hasibul-forhad-shanto.github.io/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://shantokhan500.github.io/hasibul-forhad-shanto/images/hasibul-forhad-shanto.jpg</image:loc>
+      <image:loc>https://hasibul-forhad-shanto.github.io/images/hasibul-forhad-shanto.jpg</image:loc>
       <image:title>Hasibul Forhad Shanto — Frontend Developer</image:title>
       <image:caption>Portrait of Hasibul Forhad Shanto, Frontend Developer from Bangladesh</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://shantokhan500.github.io/hasibul-forhad-shanto/images/hasibul-forhad-shanto-profile.jpg</image:loc>
+      <image:loc>https://hasibul-forhad-shanto.github.io/images/hasibul-forhad-shanto-profile.jpg</image:loc>
       <image:title>Hasibul Forhad Shanto profile photo</image:title>
     </image:image>
   </url>

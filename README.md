@@ -2,7 +2,7 @@
 
 Personal portfolio of **Hasibul Forhad Shanto**, Frontend Developer from Bangladesh.
 
-Live (after GitHub Pages upload): https://shantokhan500.github.io/hasibul-forhad-shanto/
+Live (after GitHub Pages upload): https://hasibul-forhad-shanto.github.io/
 
 ## What's inside
 - `index.html` — page with SEO meta, Open Graph and Person schema (schema.org) so Google can show his name + photo in search
@@ -15,4 +15,4 @@ Live (after GitHub Pages upload): https://shantokhan500.github.io/hasibul-forhad
 1. Create a public repo named exactly `hasibul-forhad-shanto`
 2. Upload all files in this folder (keep the `images/` folder structure)
 3. Repo Settings → Pages → Source: Deploy from branch `main`, folder `/ (root)`
-4. Site goes live at https://shantokhan500.github.io/hasibul-forhad-shanto/ — Google usually indexes it within days to a few weeks
+4. Site goes live at https://hasibul-forhad-shanto.github.io/ — Google usually indexes it within days to a few weeks
